@@ -1,0 +1,18 @@
+services:
+  goae-goz-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: goae-goz-mcp:latest
+    container_name: goae-goz-mcp
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8000}:8000"
+    environment:
+      PORT: "8000"
+      MCP_PATH: "${MCP_PATH:-/mcp}"
+      MCP_STATELESS: "${MCP_STATELESS:-true}"
+      GOAE_DB_PATH: "/app/data/goae.db"
+      GOZ_DB_PATH: "/app/data/goz.db"
+    volumes:
+      - ./data:/app/data
