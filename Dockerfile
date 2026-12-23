@@ -3,7 +3,9 @@ FROM ghcr.io/astral-sh/uv:python3.12-bookworm-slim
 ENV UV_COMPILE_BYTECODE=1 \
     UV_LINK_MODE=copy \
     PYTHONUNBUFFERED=1 \
+    HOST=0.0.0.0 \
     PORT=8000 \
+    TRANSPORT=streamable-http \
     MCP_PATH=/mcp \
     MCP_STATELESS=true \
     GOAE_DB_PATH=/app/data/goae.db \

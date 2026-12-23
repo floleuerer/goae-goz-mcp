@@ -8,8 +8,13 @@ services:
     restart: unless-stopped
     ports:
       - "${PORT:-8000}:8000"
+    env_file:
+      - path: .env
+        required: false
     environment:
+      HOST: "0.0.0.0"
       PORT: "8000"
+      TRANSPORT: "streamable-http"
       MCP_PATH: "${MCP_PATH:-/mcp}"
       MCP_STATELESS: "${MCP_STATELESS:-true}"
       GOAE_DB_PATH: "/app/data/goae.db"

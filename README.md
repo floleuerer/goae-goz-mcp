@@ -1,6 +1,6 @@
 # GOÄ (Gebührenordnung für Ärzte) und GOZ (Gebührenordnung für Zahnärzte) MCP Server
 
-Ein kostenloser, lokaler Open-Source-HTTP-[Model-Context-Protocol (MCP)](https://modelcontextprotocol.io/)-Server, der die deutschen Gebührenordnungen **GOÄ (*Gebührenordnung für Ärzte*)** und **GOZ (*Gebührenordnung für Zahnärzte*)** inklusive der offiziellen **BÄK-/BZÄK-Analogbewertungen** in **einem** Server mit klar getrennten Tool-Präfixen (`goae_*` und `goz_*`) bereitstellt. Entwickelt mit `uv` und [FastMCP](https://gofastmcp.com/).
+Ein kostenloser, lokaler Open-Source-HTTP-[Model-Context-Protocol (MCP)](https://modelcontextprotocol.io/)-Server, der die deutschen Gebührenordnungen **GOÄ (*Gebührenordnung für Ärzte*)** und **GOZ (*Gebührenordnung für Zahnärzte*)** inklusive der offiziellen **BÄK-/BZÄK-Analogbewertungen** in **einem** Server mit klar getrennten Tool-Präfixen (`goae_*` und `goz_*`) bereitstellt. Entwickelt mit `uv` und dem offiziellen Python-SDK [`mcp>=2.0`](https://github.com/modelcontextprotocol/python-sdk).
 
 ## Datenquellen
 

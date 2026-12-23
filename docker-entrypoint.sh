@@ -15,18 +15,4 @@ if [ ! -f "$GOAE_DB" ] || [ ! -f "$GOZ_DB" ]; then
     goae-goz-ingest --data-dir /app/data
 fi
 
-STATELESS_FLAG="--stateless"
-case "${MCP_STATELESS:-true}" in
-    0|false|FALSE|no|NO)
-        STATELESS_FLAG="--stateful"
-        ;;
-esac
-
-exec goae-goz-mcp \
-    --transport http \
-    --host 0.0.0.0 \
-    --port "${PORT:-8000}" \
-    --path "${MCP_PATH:-/mcp}" \
-    --goae-db "$GOAE_DB" \
-    --goz-db "$GOZ_DB" \
-    $STATELESS_FLAG
+exec goae-goz-mcp
